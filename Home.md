@@ -1,10 +1,10 @@
 Welcome to the break-the-web wiki!
 
 # Performance test
-## Mobile
+### Mobile
 ![opera_VvAXy5tDy9](https://github.com/Anna-Kyra/break-the-web/assets/144000242/7f4077df-2424-4d30-bd69-65b337df2522)
 
-## Desktop
+### Desktop
 ![opera_9U62D7Fgk8](https://github.com/Anna-Kyra/break-the-web/assets/144000242/78078dc8-5862-4396-991b-6161861e963b)
 
 # Afbeeldingen
@@ -14,15 +14,43 @@ Welcome to the break-the-web wiki!
 # Custom fonts/icon fonts
 
 # Kleur & kleurenblindheid
+### Menu
+> Active
+<img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 37 11" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/0d80e99d-dc66-46ea-90ee-a27b300732dc">
+
+> Zero state
+<img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 37 38" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/35a18852-247e-4c76-928e-5fe81934273d">
+
+### Articles
+> Body tekst
+<img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 38 01" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/50565dba-1d33-47e3-9e0e-2b230281d5e6">
+
+> Titel manga
+<img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 38 32" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/51c82a7e-bf30-4507-a699-88d66c75a8d4">
+
+> Kopjes
+<img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 38 44" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/afde6026-ae1d-4fc3-8738-b60959e87e33">
+
+### Button
+<img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 39 17" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/ec49ecb0-df25-4510-bee6-338761bdd329">
+
+### Broodtekst
+<img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 39 42" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/6c34e601-615f-4e67-ba7a-729c44108874">
+
+
 
 
 # Muis/Trackpad
+https://github.com/Anna-Kyra/break-the-web/assets/144000242/e501fe3a-a749-4103-b665-75bd19db8639
+
+Over het algemeen zie je niet veel wanneer er door de website getabbed word. Alleen het menu is een verschil met contrast en in het gedeelte 'Hot Update' worden de afbeelding een stukje naar boven verplaatst. De afbeeldingen van het gedeelte 'Hot Update' blijven omhoog staan tot dat je de pagina refreshed, dus je kan het niet goed meer terug zien.
+
 
 # Javascript (volledig)
-## Zonder JavaScript
+### Zonder JavaScript
 ![js](https://github.com/Anna-Kyra/break-the-web/assets/144000242/a36b4564-57dd-4e99-ac3f-ba06a61b2f4c)
 
-## Originele site:
+### Originele site:
 ![origineel2](https://github.com/Anna-Kyra/break-the-web/assets/144000242/c876370b-74f9-4aee-9cc5-10a600b73621)
 ![origineel](https://github.com/Anna-Kyra/break-the-web/assets/144000242/ec4e3a9a-9b62-4540-b0e6-d6d9558ae108)
 
