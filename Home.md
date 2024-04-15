@@ -37,8 +37,7 @@ Welcome to the break-the-web wiki!
 ### Broodtekst
 <img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 39 42" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/6c34e601-615f-4e67-ba7a-729c44108874">
 
-
-
+Kan beter, met kleine tekst is het contrast bij de meeste niet goed.
 
 # Muis/Trackpad
 https://github.com/Anna-Kyra/break-the-web/assets/144000242/e501fe3a-a749-4103-b665-75bd19db8639
