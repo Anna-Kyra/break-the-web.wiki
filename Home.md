@@ -1,19 +1,25 @@
-Welcome to the break-the-web wiki!
+# Samenvatting
+Zoals je zult zien als je door de screenshots en hun resultaten bladert, lijkt het erop dat de website niet "goed" werkt. Als je de afbeeldingen eruit haalt, is er helemaal geen alt-tekst en als je JavaScript uitzet, staat alles uit omdat de website voor 90% op JavaScript draait. Alle inhoud verdwijnt waardoor het zeer ontoegankelijk wordt. Wat kleurenblindheid betreft, deze slaagt ook niet voor de test. Het heeft een algemeen resultaat van slechte prestaties.
 
-# Performance test
+# MangaSee123
+Door de stappen voor een prestatietest te volgen, kunt u waardevolle inzichten verkrijgen in de prestaties van uw website en gebieden identificeren waarop u de laadsnelheid en toegankelijkheid kunt verbeteren voor een betere gebruikerservaring en inzicht voor geleidelijke verbetering; Dit is de praktijk waarbij een website wordt gebouwd die voor alle gebruikers functioneert, met extra functies voor gebruikers waarvoor Javascript is ingeschakeld.
+
+Voor deze tests hebben we MangaSee123 gekozen om een kijkje te nemen op hun website en hoe deze werkt.
+
+# Performance test (Ilona)
 ### Mobile
 ![opera_VvAXy5tDy9](https://github.com/Anna-Kyra/break-the-web/assets/144000242/7f4077df-2424-4d30-bd69-65b337df2522)
 
 ### Desktop
 ![opera_9U62D7Fgk8](https://github.com/Anna-Kyra/break-the-web/assets/144000242/78078dc8-5862-4396-991b-6161861e963b)
 
-# Afbeeldingen
+# Afbeeldingen (Ilona)
 ![chrome_Mw3nmfxFEI](https://github.com/Anna-Kyra/break-the-web/assets/144000242/bbd52550-49c9-4fcb-8456-b6b2f57688bf)
 ![7W4YUdbAdt](https://github.com/Anna-Kyra/break-the-web/assets/144000242/3feacee4-991c-4387-bcc1-91c02244fa1b)
 
-# Custom fonts/icon fonts
+# Custom fonts/icon fonts (Kaan)
 
-# Kleur & kleurenblindheid
+# Kleur & kleurenblindheid (Anna-Kyra)
 ### Menu
 > Active
 <img width="592" alt="Scherm­afbeelding 2024-04-15 om 12 37 11" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/0d80e99d-dc66-46ea-90ee-a27b300732dc">
@@ -39,13 +45,13 @@ Welcome to the break-the-web wiki!
 
 Kan beter, met kleine tekst is het contrast bij de meeste niet goed.
 
-# Muis/Trackpad
+# Muis/Trackpad (Anna-Kyra)
 https://github.com/Anna-Kyra/break-the-web/assets/144000242/e501fe3a-a749-4103-b665-75bd19db8639
 
 Over het algemeen zie je niet veel wanneer er door de website getabbed word. Alleen het menu is een verschil met contrast en in het gedeelte 'Hot Update' worden de afbeelding een stukje naar boven verplaatst. De afbeeldingen van het gedeelte 'Hot Update' blijven omhoog staan tot dat je de pagina refreshed, dus je kan het niet goed meer terug zien.
 
 
-# Javascript (volledig)
+# Javascript (volledig) (Ilona)
 ### Zonder JavaScript
 ![js](https://github.com/Anna-Kyra/break-the-web/assets/144000242/a36b4564-57dd-4e99-ac3f-ba06a61b2f4c)
 
@@ -54,7 +60,7 @@ Over het algemeen zie je niet veel wanneer er door de website getabbed word. All
 ![origineel](https://github.com/Anna-Kyra/break-the-web/assets/144000242/ec4e3a9a-9b62-4540-b0e6-d6d9558ae108)
 
 
-# Content/Ad blockers
+# Content/Ad blockers (Kaan)
 
 
 
