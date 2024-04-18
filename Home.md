@@ -65,6 +65,76 @@ Over het algemeen zie je niet veel wanneer er door de website getabbed word. All
 ## Content/Ad blockers (Kaan)
 
 # Duolingo
+## Performance test 
+### Mobile
+
+### Desktop
+
+## Afbeeldingen 
+
+## Custom fonts/icon fonts 
+
+## Kleur & kleurenblindheid
+### Menu
 
 
+### Articles
+
+
+### Button
+
+
+### Broodtekst
+
+
+## Muis/Trackpad 
+
+
+
+## Javascript (volledig) 
+### Zonder JavaScript
+
+
+### Originele site:
+
+
+
+## Content/Ad blockers 
+# Letterboxd
+
+## Performance test 
+### Mobile
+
+### Desktop
+
+## Afbeeldingen 
+
+## Custom fonts/icon fonts 
+
+## Kleur & kleurenblindheid
+### Menu
+
+
+### Articles
+
+
+### Button
+
+
+### Broodtekst
+
+
+## Muis/Trackpad 
+
+
+
+## Javascript (volledig) 
+### Zonder JavaScript
+
+
+### Originele site:
+
+
+
+## Content/Ad blockers
 
