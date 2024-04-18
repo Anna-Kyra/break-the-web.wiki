@@ -20,6 +20,8 @@ Voor deze tests hebben we MangaSee123 gekozen om een kijkje te nemen op hun webs
 ![7W4YUdbAdt](https://github.com/Anna-Kyra/break-the-web/assets/144000242/3feacee4-991c-4387-bcc1-91c02244fa1b)
 
 ## Custom fonts/icon fonts (Kaan)
+![322761320-2ac68fd9-f767-4b28-87dc-79ed11b3a510](https://github.com/Anna-Kyra/break-the-web/assets/144000242/65203cb1-9476-42dc-b4bb-38c7329caec6)
+
 Dit zijn de fonts die gebruikt worden, je ziet hieraan ook dat er veel fallback fonts zijn zodat je op (bijna) elk device een custom font hebt, als dit uit staat dan krijg je de normale fonts te zien zoals helvetica en arial.
 
 ## Kleur & kleurenblindheid (Anna-Kyra)
@@ -66,9 +68,11 @@ Over het algemeen zie je niet veel wanneer er door de website getabbed word. All
 ## Content/Ad blockers (Kaan)
 
 Als je adblockers uitzet, krijg je geen directe overvloed aan ads op de homepagina, die ziet er namelijk hetzelfde uit maar als je een manga uitkiest om te lezen krijg je het volgende te zien:
+![322760823-a1f0a302-45b0-4828-a392-ac71d9127133](https://github.com/Anna-Kyra/break-the-web/assets/144000242/a585f6cf-7b15-4d17-840c-7aa64154b909)
 
 
 Als adblocker aan staat dan zie je geen ads:
+![322833630-28cfc899-c3e8-480d-abf9-c93e3d7f8739](https://github.com/Anna-Kyra/break-the-web/assets/144000242/2956ac30-d897-4315-9f14-316aaa22f747)
 
 # Duolingo
 ## Performance test 
