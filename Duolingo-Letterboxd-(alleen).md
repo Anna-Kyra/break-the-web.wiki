@@ -68,21 +68,30 @@ Er gebeurt niks met.zonder add blocker.
 
 ## Afbeeldingen 
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 07 56" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/d858a08e-69d2-467e-b984-5416c6f1b626">
+Alles wat visueel is heeft geen afbeeldingen meer. Je kan deze website nog wel gebruiken, maar de afbeeldingen worden wel als een key feature gebruikt. Je kan dus niet zien op welke film je klikt.
 
 ## Styling
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 10 12" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/b8dbdd50-9e1f-4e32-97eb-1a81a69039df">
+De website kan nog wel goed gebruikt worden zonder de HTML.
 
 ## Custom fonts/icon fonts 
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 16 48" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/60b5eab1-f6d2-45da-9fa5-f11b919116be">
+De website is nog goed te gebruiken zonder custom fonts.
 
 ## Muis/Trackpad 
 https://github.com/Anna-Kyra/break-the-web/assets/144000242/2c219d7e-5a63-4687-a02e-0dc122b7c5c0
-
+Het gebruik van tab doet vrij weinig. Er is nergens te zien waar je op de pagina bent.
 
 ## Javascript (volledig) 
 ### Zonder JavaScript
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 26 51" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/f54c1191-1b44-4716-9232-d1bfa6cea9e2">
+De website is nog goed te gebruiken zonder javascript.
 
 ## Content/Ad blockers
+> Met
 <img width="1792" alt="Scherm­afbeelding 2024-04-18 om 23 20 35" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/07109335-fb3b-4053-a8ea-4ee25647266b">
+
+> Zonder
 <img width="1792" alt="Scherm­afbeelding 2024-04-18 om 23 20 47" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/f0df3587-281e-4b49-97f9-28e576b59cd6">
+
+De website maakt gebruik van cookies in het beeld en als adblocker aanstaat zijn deze niet meer te zien.
