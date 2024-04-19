@@ -13,12 +13,19 @@
 ## Afbeeldingen 
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 08 05" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/75c9441c-3cb8-47d9-8c31-5a910289324b">
 
+## Styling
+
+
 ## Custom fonts/icon fonts 
 
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 16 28" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/db9acfc2-364b-4540-9078-c4fadb3fa510">
 
 
 ## Muis/Trackpad 
+
+https://github.com/Anna-Kyra/break-the-web/assets/144000242/78ce9460-275e-446f-9c81-9cd3101fc47f
+
+
 
 
 
