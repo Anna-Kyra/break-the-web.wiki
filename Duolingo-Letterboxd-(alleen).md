@@ -1,33 +1,42 @@
 # Duolingo
 ## Performance test 
 ### Mobile
+> lighthouse
 <img width="870" alt="Scherm­afbeelding 2024-04-18 om 22 50 51" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/237926ea-7fe5-4b1e-88b3-d2288a59b468">
 <img width="870" alt="Scherm­afbeelding 2024-04-18 om 22 51 00" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/1cac9222-7ad5-479d-81e7-278bb57e89fd">
+> PageSpeed
 <img width="1092" alt="Scherm­afbeelding 2024-04-18 om 22 52 03" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/355afb7a-37a8-4d2e-9028-ce5fb058154f">
 
 ### Desktop
+> Lighthouse
 <img width="870" alt="Scherm­afbeelding 2024-04-18 om 22 49 37" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/43e1c3e8-ccc7-47e3-9e48-6f96762a98d1">
 <img width="870" alt="Scherm­afbeelding 2024-04-18 om 22 50 01" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/45992d6d-946c-4634-9512-bb297f90c67f">
+> PageSpeed
 <img width="1092" alt="Scherm­afbeelding 2024-04-18 om 22 52 09" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/fbcd1a03-8be2-4526-b2f7-3e0e20523b28">
 
 ## Afbeeldingen 
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 08 05" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/75c9441c-3cb8-47d9-8c31-5a910289324b">
+Zonder afbeelding blijft de site hetzelfde.
 
 ## Styling
 <img width="1680" alt="Scherm­afbeelding 2024-04-19 om 09 47 26" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/4dc2690c-d8b5-4f9a-b5b5-5214fb186bdc">
 <img width="1680" alt="Scherm­afbeelding 2024-04-19 om 09 47 34" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/0cc1cef0-ef88-4599-90a0-a19a8fc82330">
 <img width="1680" alt="Scherm­afbeelding 2024-04-19 om 09 47 40" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/82a60a02-b064-4c10-a58c-29565d137f6b">
 
+Heb ipv kleuren gekozen om de site te laten zien zonder styling. Alle icons worden te groot weergegeven met alleen HTML en is daardoor ook niet meer te gebruiken.
+
 
 ## Custom fonts/icon fonts 
-
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 16 28" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/db9acfc2-364b-4540-9078-c4fadb3fa510">
+
+Wanneer de custom fonts uit zijn doet de site het nog naar behoren.
 
 
 ## Muis/Trackpad 
 
 https://github.com/Anna-Kyra/break-the-web/assets/144000242/78ce9460-275e-446f-9c81-9cd3101fc47f
 
+Het gebruik van tab doet vrij weinig. Er is nergens te zien waar je op de pagina bent.
 
 
 
@@ -36,9 +45,14 @@ https://github.com/Anna-Kyra/break-the-web/assets/144000242/78ce9460-275e-446f-9
 ### Zonder JavaScript
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 03 27" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/263383ad-a504-410e-a9ba-1f599894d3f0">
 
+De website werkt niet wanneer er geen javascript aanwezig is. Je wordt dan naar een andere pagina gestuurd waarbij er word gevraagd om de app te downloaden.
+
 ## Content/Ad blockers 
+> Met 
 <img width="1792" alt="Scherm­afbeelding 2024-04-18 om 23 21 15" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/b8224f4f-8f84-46f5-add8-f096da1d13be">
+> Zonder
 <img width="1792" alt="Scherm­afbeelding 2024-04-18 om 23 21 29" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/638606e7-bc36-4f9e-ba4e-08c431ab050a">
+Er gebeurt niks met.zonder add blocker.
 
 # Letterboxd
 ## Performance test 
