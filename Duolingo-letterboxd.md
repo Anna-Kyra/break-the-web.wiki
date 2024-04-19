@@ -14,6 +14,9 @@
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 08 05" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/75c9441c-3cb8-47d9-8c31-5a910289324b">
 
 ## Styling
+<img width="1680" alt="Scherm­afbeelding 2024-04-19 om 09 47 26" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/4dc2690c-d8b5-4f9a-b5b5-5214fb186bdc">
+<img width="1680" alt="Scherm­afbeelding 2024-04-19 om 09 47 34" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/0cc1cef0-ef88-4599-90a0-a19a8fc82330">
+<img width="1680" alt="Scherm­afbeelding 2024-04-19 om 09 47 40" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/82a60a02-b064-4c10-a58c-29565d137f6b">
 
 
 ## Custom fonts/icon fonts 
@@ -59,6 +62,8 @@ https://github.com/Anna-Kyra/break-the-web/assets/144000242/78ce9460-275e-446f-9
 <img width="1680" alt="Scherm­afbeelding 2024-04-18 om 23 16 48" src="https://github.com/Anna-Kyra/break-the-web/assets/144000242/60b5eab1-f6d2-45da-9fa5-f11b919116be">
 
 ## Muis/Trackpad 
+https://github.com/Anna-Kyra/break-the-web/assets/144000242/2c219d7e-5a63-4687-a02e-0dc122b7c5c0
+
 
 ## Javascript (volledig) 
 ### Zonder JavaScript
